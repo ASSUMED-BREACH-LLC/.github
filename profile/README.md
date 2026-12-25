@@ -7,7 +7,7 @@
   <a href="https://www.assumed-breach.com/services">Services</a> ·
   <a href="https://www.assumed-breach.com/what-is-assumed-breach">Methodology</a> ·
   <a href="https://www.assumed-breach.com/faq">FAQ</a> ·
-  <a href="https://cal.com/ahmedp/discovery-call">Book a discovery call</a>
+  <a href="https://cal.com/ahmedpinger/discovery-call">Book a discovery call</a>
 </p>
 
 ---
@@ -141,4 +141,4 @@ independent research rather than from client engagements here:
 
 [assumed-breach.com](https://www.assumed-breach.com) ·
 [LinkedIn](https://www.linkedin.com/company/assumed-breach/) ·
-[Book a discovery call](https://cal.com/ahmedp/discovery-call)
+[Book a discovery call](https://cal.com/ahmedpinger/discovery-call)
